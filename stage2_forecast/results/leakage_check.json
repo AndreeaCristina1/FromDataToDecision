@@ -1,0 +1,70 @@
+{
+ "contemporaneous": {
+  "county_overnight_feature": "contemporaneous",
+  "n_trees": 70,
+  "validation_r2": 0.7274578365111323,
+  "gbm": {
+   "training": {
+    "rmse_log": 0.5292723201609526,
+    "mae_log": 0.38699063024051433,
+    "r2_log": 0.9125696052630877,
+    "rmse_nights": 1409.5854488917646,
+    "mae_nights": 499.1903651101241
+   },
+   "test": {
+    "rmse_log": 1.0383464507086615,
+    "mae_log": 0.720377253298181,
+    "r2_log": 0.6856145425733069,
+    "rmse_nights": 2546.9663507206874,
+    "mae_nights": 1113.6826310958054
+   },
+   "county_rmse": 11368.15464147174
+  },
+  "regression_14": {
+   "test": {
+    "rmse_log": 1.0758111593950135,
+    "mae_log": 0.7457566417340946,
+    "r2_log": 0.6625184982711885,
+    "rmse_nights": 2767.994440440355,
+    "mae_nights": 1143.9568725242216
+   },
+   "county_rmse": 19902.796573823696
+  },
+  "importance_county_overnight": 0.010474478545637617,
+  "importance_capacity": 0.561523197378381
+ },
+ "lagged": {
+  "county_overnight_feature": "lagged",
+  "n_trees": 72,
+  "validation_r2": 0.7383423112330012,
+  "gbm": {
+   "training": {
+    "rmse_log": 0.5137419386998997,
+    "mae_log": 0.3711363672094184,
+    "r2_log": 0.9176252487883207,
+    "rmse_nights": 1370.1445831160822,
+    "mae_nights": 486.47915543537596
+   },
+   "test": {
+    "rmse_log": 1.0193339272013113,
+    "mae_log": 0.714103051504939,
+    "r2_log": 0.6970221761638609,
+    "rmse_nights": 2500.8563171735977,
+    "mae_nights": 1098.9942742233895
+   },
+   "county_rmse": 11191.219499505625
+  },
+  "regression_14": {
+   "test": {
+    "rmse_log": 1.0833152238066295,
+    "mae_log": 0.7371641719476798,
+    "r2_log": 0.6577940347440494,
+    "rmse_nights": 2388.2912621901987,
+    "mae_nights": 1038.357791316284
+   },
+   "county_rmse": 15236.747075165229
+  },
+  "importance_county_overnight": 0.05060402077057323,
+  "importance_capacity": 0.5378640366071744
+ }
+}
