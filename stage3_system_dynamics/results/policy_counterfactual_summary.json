@@ -1,0 +1,29 @@
+{
+ "settings": 84,
+ "best_error": 29.976482122853177,
+ "reference_error_slope0.4_mid2013": 30.16642985681463,
+ "within_1.5pct_of_best": {
+  "n": 60,
+  "ratio_min": 5.6990860411772815,
+  "ratio_median": 7.619389039117408,
+  "ratio_max": 9.770599427448907,
+  "no_policy_capacity_min": 48339.10176208273,
+  "no_policy_capacity_max": 82873.28820577603
+ },
+ "within_3pct_of_best": {
+  "n": 80,
+  "ratio_min": 5.6990860411772815,
+  "ratio_median": 7.892433817515281,
+  "ratio_max": 9.801858208139064,
+  "no_policy_capacity_min": 48184.94513701694,
+  "no_policy_capacity_max": 82873.28820577603
+ },
+ "all": {
+  "n": 84,
+  "ratio_min": 4.850099809414138,
+  "ratio_median": 7.785977913504477,
+  "ratio_max": 9.801858208139064,
+  "no_policy_capacity_min": 48184.94513701694,
+  "no_policy_capacity_max": 97379.85166475392
+ }
+}
